@@ -161,6 +161,7 @@ label {
   color: var(--text-h);
   margin-bottom: 8px;
   letter-spacing: 0.2px;
+  text-align: start;
 }
 
 .label-small {
@@ -206,8 +207,8 @@ select[aria-invalid='true'] {
 
 .toggle-password {
   position: absolute;
-  right: 12px;
-  top: 50%;
+  right: 10px;
+  top: 70%;
   transform: translateY(-50%);
   background: transparent;
   border: none;
